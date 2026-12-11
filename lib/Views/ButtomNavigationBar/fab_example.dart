@@ -171,7 +171,7 @@ class _FabExampleState extends State<FabExample> {
         ],
       ),
 
-      floatingActionButton: FloatingActionButton.extended(
+      floatingActionButton: FloatingActionButton(
 
         onPressed: () {
           debugPrint("Add Transactions");
@@ -191,10 +191,11 @@ class _FabExampleState extends State<FabExample> {
 
         splashColor: Colors.blue,
 
-        label: Icon(Icons.add),
+        child: Icon(Icons.add),
       ),
 
       floatingActionButtonLocation: FloatingActionButtonLocation.miniEndFloat,
     );
   }
 }
+
